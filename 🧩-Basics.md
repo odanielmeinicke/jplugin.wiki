@@ -31,8 +31,8 @@ public class HelloPlugin {
 If your plugin relies on others, use `@Dependency`:
 
 ```java
-@Dependency(FooPlugin.class)
-@Dependency(BarPlugin.class)
+@Dependency(type = FooPlugin.class)
+@Dependency(type = BarPlugin.class)
 @Plugin(name = "BazPlugin", description = "Uses Foo and Bar")
 public class BazPlugin {
   public static void initialize() {
@@ -282,7 +282,7 @@ By leveraging **Attributes**, you combine declarative defaults with the flexibil
 ### Full Example
 
 ```java
-@Dependency(FooPlugin.class)
+@Dependency(type = FooPlugin.class)
 @Category("Integration")
 @Priority(2)
 @Attribute(key="initialization method", type=String.class, string="startHere")
