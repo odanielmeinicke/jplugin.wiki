@@ -188,7 +188,7 @@ import dev.meinicke.plugin.initializer.ConstructorPluginInitializer;
  * This is a plug-in that represents an HTTP page at an website environment
  * As you can see, this class is private and final, but the JPlugin still can access it.
  */
-@Category(name = "HTTP Page")
+@Category("HTTP Page")
 @Plugin(name = "Authentication Page", description = "The authentication page that allow users to access the dashboard at the website.")
 final class Authentication extends Page {
 
